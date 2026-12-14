@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Boda Madhu — Java Full Stack Developer & 2026 Computer Science (AI & ML) Graduate skilled in Java, Spring Boot, Spring Security, REST APIs, and MySQL."
+  />
+  <title>Boda Madhu — Java Full Stack Developer</title>
+  <link rel="icon" href="assets/profile.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Canvas & Ambient Mesh -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+  <div class="aurora-mesh" aria-hidden="true">
+    <span class="aurora aurora-1"></span>
+    <span class="aurora aurora-2"></span>
+    <span class="aurora aurora-3"></span>
+  </div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Floating Glass Capsule Navbar -->
+  <header class="header-wrap" id="top">
+    <nav class="floating-nav container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Boda Madhu home">
+        <span class="brand-avatar">
+          <img src="assets/profile.jpg" alt="" width="30" height="30" />
+        </span>
+        <span class="brand-name">Boda<span class="brand-accent">Madhu</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            class="theme-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle light and dark theme"
+            title="Switch theme"
+          >
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+            </svg>
+          </button>
+          <a href="#contact" class="btn btn-primary btn-sm magnetic">Let's Talk</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Bento Hero Section -->
+    <section class="hero section">
+      <div class="container hero-layout">
+        <div class="hero-left reveal">
+          <div class="availability-chip">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Available for Entry-Level Java &amp; Software Engineer Roles</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Engineering reliable <span class="text-shimmer">Java backends</span> &amp; full-stack solutions.
+          </h1>
+
+          <div class="role-ticker">
+            <span class="ticker-label">ROLE //</span>
+            <span id="typed-role">Java Full Stack Developer</span><span class="typed-caret" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-bio">
+            I'm <strong>Boda Madhu</strong>, a 2026 Computer Science (AI &amp; ML) graduate and
+            <strong>Java Full Stack Developer Intern at Voidmain Technologies</strong>. I specialize in
+            Spring Boot, Spring Security, REST APIs, and MySQL—turning complex workflows into clean, tested software.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+            <a
+              href="https://github.com/madhuboda264"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass magnetic"
+            >
+              GitHub Profile
+            </a>
+            <button
+              type="button"
+              class="btn btn-outline magnetic"
+              data-copy="madhuboda264@gmail.com"
+            >
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-quick-links">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"></path>
+                <circle cx="12" cy="11" r="2"></circle>
+              </svg>
+              Hyderabad, Telangana
+            </span>
+            <a href="mailto:madhuboda264@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
+              madhuboda264@gmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/madhuboda45" target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Bento Right Showcase -->
+        <aside class="hero-bento reveal" aria-label="Boda Madhu Bento Profile">
+          <div class="bento-card bento-portrait tilt-card">
+            <div class="portrait-orbit">
+              <div class="portrait-ring"></div>
+              <div class="portrait-crop">
+                <img
+                  src="assets/profile.jpg"
+                  alt="Portrait of Boda Madhu"
+                  width="150"
+                  height="150"
+                />
+              </div>
+              <span class="portrait-badge">2026 Grad</span>
+            </div>
+
+            <div class="portrait-info">
+              <h2>Boda Madhu</h2>
+              <p>Java Full Stack Developer</p>
+              <div class="portrait-tags">
+                <span>Spring Boot</span>
+                <span>Spring Security</span>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-row">
+            <div class="bento-card bento-stat tilt-card">
+              <span class="stat-kicker">Current Internship</span>
+              <strong>Voidmain Technologies</strong>
+              <span class="stat-sub">Sept 2026 – Present</span>
+            </div>
+
+            <div class="bento-card bento-stat tilt-card">
+              <span class="stat-kicker">Flagship Build</span>
+              <strong>LoanWise System</strong>
+              <span class="stat-sub">End-to-End Spring Boot</span>
+            </div>
+          </div>
+
+          <div class="bento-card bento-terminal tilt-card">
+            <div class="terminal-head">
+              <span class="dot red"></span>
+              <span class="dot amber"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">Application.properties — Live Focus</span>
+            </div>
+            <div class="terminal-lines">
+              <p><span class="t-key">dev.architecture</span> = <span class="t-val">MVC / Controller-Service-Repo</span></p>
+              <p><span class="t-key">dev.security</span> = <span class="t-val">Spring Security &amp; RBAC</span></p>
+              <p><span class="t-key">dev.persistence</span> = <span class="t-val">Spring Data JPA &amp; Hibernate</span></p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Infinite Tech Marquee -->
+    <section class="marquee-band" aria-label="Core technology stack">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>Spring Security</span>
+          <span>Spring Data JPA</span>
+          <span>Hibernate</span>
+          <span>REST APIs</span>
+          <span>MySQL</span>
+          <span>Oracle</span>
+          <span>MongoDB</span>
+          <span>JavaScript</span>
+          <span>HTML5 &amp; CSS3</span>
+          <span>Postman</span>
+          <span>Maven</span>
+          <span>Git &amp; GitHub</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>Spring Security</span>
+          <span>Spring Data JPA</span>
+          <span>Hibernate</span>
+          <span>REST APIs</span>
+          <span>MySQL</span>
+          <span>Oracle</span>
+          <span>MongoDB</span>
+          <span>JavaScript</span>
+          <span>HTML5 &amp; CSS3</span>
+          <span>Postman</span>
+          <span>Maven</span>
+          <span>Git &amp; GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Bento Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 // PROFILE</span>
+          <h2>Crafted for clean architecture &amp; real-world reliability</h2>
+        </div>
+
+        <div class="about-bento">
+          <article class="glass-card about-story reveal">
+            <span class="card-label">About Me</span>
+            <p>
+              I am a 2026 Computer Science and Engineering (AI &amp; ML) graduate from
+              <strong>Annamacharya Institute of Technology &amp; Sciences, Hyderabad</strong>, currently working as a
+              <strong>Java Full Stack Developer Intern at Voidmain Technologies</strong>.
+            </p>
+            <p>
+              Backed by intensive hands-on training at <strong>PRR Technologies, Hyderabad</strong>, I build structured backend applications using Java, Spring Boot, REST APIs, Hibernate/JPA, and relational databases—verifying every endpoint with Postman test cases and maintaining clean GitHub workflows.
+            </p>
+          </article>
+
+          <article class="glass-card about-pillars reveal">
+            <span class="card-label">Engineering Focus</span>
+            <ul class="pillar-list">
+              <li>
+                <strong>Clean MVC Layering</strong>
+                <span>Controller, Service &amp; Repository separation for maintainable codebases.</span>
+              </li>
+              <li>
+                <strong>Security &amp; Access Control</strong>
+                <span>Authentication &amp; role-based authorization with Spring Security.</span>
+              </li>
+              <li>
+                <strong>Verified API Quality</strong>
+                <span>Endpoint validation in Postman and documented test results on GitHub.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Interactive Deck -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 // CAPABILITIES</span>
+          <h2>Technical Arsenal</h2>
+        </div>
+
+        <div class="skills-tabs reveal" role="tablist" aria-label="Filter technical skills">
+          <button class="tab-pill active" type="button" data-filter="all">All Stack</button>
+          <button class="tab-pill" type="button" data-filter="languages">Languages</button>
+          <button class="tab-pill" type="button" data-filter="backend">Backend</button>
+          <button class="tab-pill" type="button" data-filter="frontend">Frontend</button>
+          <button class="tab-pill" type="button" data-filter="databases">Databases</button>
+          <button class="tab-pill" type="button" data-filter="tools">Tools &amp; Core CS</button>
+        </div>
+
+        <div class="skills-bento">
+          <article class="glass-card skill-tile reveal" data-category="languages">
+            <div class="skill-top">
+              <span class="skill-badge">&lt;/&gt;</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip chip-primary">Java</span>
+              <span class="chip">SQL</span>
+              <span class="chip">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-tile reveal" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-badge">{ }</span>
+              <h3>Backend Technologies</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip chip-primary">Spring Boot</span>
+              <span class="chip chip-primary">REST APIs</span>
+              <span class="chip">Spring Security</span>
+              <span class="chip">Spring Data JPA</span>
+              <span class="chip">Hibernate</span>
+              <span class="chip">JDBC</span>
+              <span class="chip">Servlets</span>
+              <span class="chip">JSP</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-tile reveal" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge">&#9635;</span>
+              <h3>Frontend Technologies</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-tile reveal" data-category="databases">
+            <div class="skill-top">
+              <span class="skill-badge">&#9707;</span>
+              <h3>Databases</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip chip-primary">MySQL</span>
+              <span class="chip">Oracle</span>
+              <span class="chip">MongoDB</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-tile reveal" data-category="tools">
+            <div class="skill-top">
+              <span class="skill-badge">&#9881;</span>
+              <h3>Developer Tools</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Maven</span>
+              <span class="chip">Postman</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-tile reveal" data-category="tools">
+            <div class="skill-top">
+              <span class="skill-badge">&#9670;</span>
+              <h3>Core CS Concepts</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">OOP</span>
+              <span class="chip">Collections Framework</span>
+              <span class="chip">DSA (Basics)</span>
+              <span class="chip">DBMS</span>
+              <span class="chip">Operating Systems</span>
+              <span class="chip">Computer Networks</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 // FEATURED WORK</span>
+          <h2>Selected Projects</h2>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Flagship Project: LoanWise -->
+          <article class="glass-card project-showcase tilt-card reveal">
+            <div class="project-content">
+              <div class="project-badges">
+                <span class="badge-glow">Flagship Project</span>
+                <span class="badge-mono">Java &bull; Spring Boot &bull; MySQL</span>
+              </div>
+              <h3>LoanWise – Automated End-to-End Loan Management System</h3>
+              <p class="project-lead">
+                A complete backend-driven loan lifecycle platform automating customer applications, document verification, role-based approvals, and real-time tracking.
+              </p>
+              <ul class="feature-list">
+                <li>MVC Architecture separating Controller, Service, and Repository layers.</li>
+                <li>Spring Security for authentication &amp; role-based authorization (RBAC).</li>
+                <li>Spring Data JPA &amp; Hibernate for ORM and clean entity relationships.</li>
+                <li>Document upload, verification, management, and end-to-end loan tracking.</li>
+              </ul>
+              <div class="chip-wrap">
+                <span class="chip chip-primary">Java</span>
+                <span class="chip chip-primary">Spring Boot</span>
+                <span class="chip">Spring Security</span>
+                <span class="chip">Hibernate / JPA</span>
+                <span class="chip">MySQL</span>
+              </div>
+              <div class="project-cta">
+                <a
+                  href="https://github.com/madhuboda264/Automated_End-to-End-Loan_Management_System"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm magnetic"
+                >
+                  View Source on GitHub ↗
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm project-modal-btn"
+                  data-project="loanwise"
+                >
+                  Architecture Flow
+                </button>
+              </div>
+            </div>
+
+            <!-- Interactive Mini Architecture Visual -->
+            <div class="arch-panel" aria-hidden="true">
+              <div class="arch-title">System Flow</div>
+              <div class="arch-step"><span>01</span> Client Request</div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-step accent"><span>02</span> Spring Security (RBAC)</div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-step"><span>03</span> Controller &rarr; Service</div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-step"><span>04</span> JPA / Hibernate &rarr; MySQL</div>
+            </div>
+          </article>
+
+          <!-- Academic Project: AI-Based Interview Monitoring System -->
+          <article class="glass-card project-showcase tilt-card reveal">
+            <div class="project-content">
+              <div class="project-badges">
+                <span class="badge-mono">Academic Major Project</span>
+                <span class="badge-mono">Web App &bull; AI Workflows</span>
+              </div>
+              <h3>AI-Based Interview Monitoring System</h3>
+              <p class="project-lead">
+                Final-year B.Tech major project built to streamline online interview sessions through automated monitoring workflows and structured backend integration.
+              </p>
+              <ul class="feature-list">
+                <li>Participated in developing the web-based interview monitoring system for the final-year project.</li>
+                <li>Assisted with backend integration, application testing, and project documentation.</li>
+                <li>Gained practical exposure to AI-based interview monitoring concepts and workflows.</li>
+              </ul>
+              <div class="chip-wrap">
+                <span class="chip chip-primary">Web Application</span>
+                <span class="chip">Backend Integration</span>
+                <span class="chip">Application Testing</span>
+                <span class="chip">AI Monitoring</span>
+                <span class="chip">Documentation</span>
+              </div>
+              <div class="project-cta">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm project-modal-btn"
+                  data-project="interview"
+                >
+                  Project Breakdown
+                </button>
+                <a
+                  href="https://github.com/madhuboda264"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-glass btn-sm"
+                >
+                  GitHub Profile ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="arch-panel" aria-hidden="true">
+              <div class="arch-title">Workflow Scope</div>
+              <div class="arch-step"><span>01</span> Candidate Session</div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-step accent"><span>02</span> AI Monitoring Engine</div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-step"><span>03</span> Backend Integration</div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-step"><span>04</span> Testing &amp; Reports</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey: Experience, Training & Education -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 // JOURNEY</span>
+          <h2>Experience, Training &amp; Education</h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="journey-column">
+            <h3 class="column-heading reveal">Experience &amp; Training</h3>
+            <div class="scroll-timeline" id="scroll-timeline">
+              <div class="timeline-rail"><div class="timeline-fill" id="timeline-fill"></div></div>
+
+              <article class="glass-card timeline-node reveal">
+                <div class="node-head">
+                  <div>
+                    <span class="status-tag">Sept 2026 – Present</span>
+                    <h4>Java Full Stack Developer Intern</h4>
+                    <p class="node-org">Voidmain Technologies</p>
+                  </div>
+                </div>
+                <ul class="feature-list">
+                  <li>Working on assigned Java Full Stack development tasks as part of the internship training program.</li>
+                  <li>Practising Java development and implementing assigned project features.</li>
+                  <li>Preparing test cases and documenting test results with screenshots in README files.</li>
+                  <li>Using GitHub to maintain and submit project assignments and development work.</li>
+                </ul>
+              </article>
+
+              <article class="glass-card timeline-node reveal">
+                <div class="node-head">
+                  <div>
+                    <span class="status-tag neutral">Technical Training</span>
+                    <h4>Java Full Stack Development Training</h4>
+                    <p class="node-org">PRR Technologies, Hyderabad</p>
+                  </div>
+                </div>
+                <ul class="feature-list">
+                  <li>Received hands-on training in Java, Spring Boot, SQL, JDBC, REST APIs, MySQL, Git, Maven, and Postman.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="journey-column">
+            <h3 class="column-heading reveal">Academic Credentials</h3>
+            <div class="edu-stack">
+              <article class="glass-card edu-tile reveal">
+                <div class="edu-top">
+                  <span class="status-tag">2022 – 2026</span>
+                  <span class="edu-grade">70.4%</span>
+                </div>
+                <h4>B.Tech – Computer Science and Engineering (AI &amp; ML)</h4>
+                <p>Annamacharya Institute of Technology &amp; Sciences, Hyderabad</p>
+              </article>
+
+              <article class="glass-card edu-tile reveal">
+                <div class="edu-top">
+                  <span class="status-tag neutral">2020 – 2022</span>
+                  <span class="edu-grade">40.3%</span>
+                </div>
+                <h4>Intermediate (MPC)</h4>
+                <p>Mathrusri Junior College, Choutuppal</p>
+              </article>
+
+              <article class="glass-card edu-tile reveal">
+                <div class="edu-top">
+                  <span class="status-tag neutral">2020</span>
+                  <span class="edu-grade">77.9%</span>
+                </div>
+                <h4>Secondary School Certificate (SSC)</h4>
+                <p>Z.P.H.S, Vellanki</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-hub reveal">
+          <div class="contact-left">
+            <span class="section-index">05 // CONNECT</span>
+            <h2>Let's build something reliable together.</h2>
+            <p>
+              Seeking an entry-level <strong>Java Developer</strong> or <strong>Software Engineer</strong> opportunity. Reach out anytime by email, phone, or GitHub.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-mini">
+                <span>Email</span>
+                <div class="mini-row">
+                  <a href="mailto:madhuboda264@gmail.com">madhuboda264@gmail.com</a>
+                  <button type="button" class="mini-copy" data-copy="madhuboda264@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-mini">
+                <span>Phone</span>
+                <div class="mini-row">
+                  <a href="tel:+919553770745">+91 9553770745</a>
+                  <button type="button" class="mini-copy" data-copy="+91 9553770745">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-mini">
+                <span>Profiles</span>
+                <div class="mini-links">
+                  <a href="https://github.com/madhuboda264" target="_blank" rel="noopener noreferrer">GitHub (@madhuboda264) ↗</a>
+                  <a href="https://www.linkedin.com/in/madhuboda45" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="field">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" type="text" placeholder="Recruiter / Hiring Manager" required />
+            </div>
+            <div class="field">
+              <label for="sender-email">Your Email</label>
+              <input id="sender-email" type="email" placeholder="name@company.com" required />
+            </div>
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" rows="4" placeholder="Hi Madhu, we'd love to connect about a Java Developer opening..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full magnetic">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Modal -->
+  <div class="modal-overlay" id="project-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-top">
+        <div>
+          <span class="section-index" id="modal-eyebrow">Details</span>
+          <h3 id="modal-title">Project</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast & Floating Back to Top -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button type="button" class="back-top-btn" id="floating-top" aria-label="Scroll to top">&uarr;</button>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="year"></span> Boda Madhu &bull; Hyderabad, Telangana</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
